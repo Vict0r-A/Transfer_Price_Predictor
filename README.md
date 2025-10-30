@@ -59,8 +59,7 @@ The hyperparameter tuning was performed using **RandomizedSearchCV** with 5-fold
 
 
  
-# Create an environment
-python -m venv .venv
+- Create an environment       python -m venv .venv
 - Windows
 .venv\Scripts\activate
 - macOS/Linux
