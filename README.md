@@ -8,14 +8,7 @@ This project builds a **supervised, machine learning regression predictive model
 [Live Demo](https://www.victoradams.co.uk/transfer_price_predictor)
 
  
----
-
-## App Preview
-
-
-
-[Click here to test the app](https://www.kaggle.com/datasets/khanghunhnguyntrng/football-players-transfer-fee-prediction-dataset)
-
+ 
 ---
 
 ## Dataset
@@ -24,10 +17,13 @@ The dataset is sourced from [Kaggle](https://www.kaggle.com/datasets/khanghunhng
 
 
 ---
+## App in Action
+<img width="1440" height="900" alt="Screenshot 2025-10-30 at 16 41 37" src="https://github.com/user-attachments/assets/d83c1abb-f620-44f6-bbaf-b4a68853e81a" />
 
 
 
----
+
+ 
 
 ## Technologies Used
 
