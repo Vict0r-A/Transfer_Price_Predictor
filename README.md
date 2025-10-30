@@ -61,18 +61,14 @@ The hyperparameter tuning was performed using **RandomizedSearchCV** with 5-fold
  
 # Create an environment
 python -m venv .venv
-# Windows
+- Windows
 .venv\Scripts\activate
-# macOS/Linux
+- macOS/Linux
 source .venv/bin/activate
-
 - Install Dependencies
 pip install -r requirements.txt
-
 - Place Model Information in Project Root Folder
 xgb_tuned_model.pkl (the model)
 feature_names.pkl  (the feature names and order)
- 
-
 - Run the App
 streamlit run app.py
