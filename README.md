@@ -4,10 +4,10 @@
 
 This project builds a **supervised, machine learning regression predictive model** that attempts to accurately predict **market value of professional football players** based on their performance metrics and positional information via **XGBoost**. It is deployed as a Streamlit app and hosted on IONOS to showcase the predictive model in action.
 
+# App in Action
 
-[Live Demo](https://www.victoradams.co.uk/transfer_price_predictor)
+ <img width="1440" height="823" alt="Screenshot 2025-10-30 at 16 43 25" src="https://github.com/user-attachments/assets/1b88a769-7f63-4f13-afce-03cb0c2e4afc" />
 
- 
  
 ---
 
@@ -17,11 +17,6 @@ The dataset is sourced from [Kaggle](https://www.kaggle.com/datasets/khanghunhng
 
 
 ---
-## App in Action
-<img width="1440" height="900" alt="Screenshot 2025-10-30 at 16 41 37" src="https://github.com/user-attachments/assets/d83c1abb-f620-44f6-bbaf-b4a68853e81a" />
-
-
-
 
  
 
